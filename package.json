@@ -1,0 +1,10 @@
+{
+  "name": "cli-utils",
+  "version": "1.0.0",
+  "description": "Utilities for building command line interfaces",
+  "main": "index.js",
+  "type": "module",
+  "keywords": ["cli", "terminal", "utils"],
+  "author": "windowsupi",
+  "license": "ISC"
+}
